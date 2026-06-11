@@ -1,123 +1,124 @@
 Calendario editorial de 2 semanas – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Mayerlin Lemos Bedoya
+Fecha:10/06/2026
+Nombre de la rama: mayerlin_lemos
 
 Tema general de la campaña comunitaria:
 
-Respuesta:
+Respuesta: Difusión responsable, participación ciudadana, convivencia digital y cultura de paz en entornos comunitarios.
 
 Pieza 1
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 1
+Día: Lunes
+Fecha: No especificada
+Tema: Verificación de información
+Tipo de pieza: Aviso de verificación
+Canal: Moodle o red comunitaria
+Público objetivo: Comunidad general
+Propósito: Prevenir la circulación de información no verificada.
+Responsable: Canal institucional comunitario
+Mensaje: Verifica la fuente antes de compartir.
+Tono: Preventivo
+Llamado a la acción: Verifica la fuente antes de compartir.
+Fuente o criterio de verificación: Canal institucional comunitario.
+Observaciones editoriales: Mensaje claro y orientado a prevenir la desinformación.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí.
 
 Pieza 2
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 1
+Día: Miércoles
+Fecha: No especificada
+Tema: Convivencia digital
+Tipo de pieza: Mensaje de convivencia digital
+Canal: Grupo comunitario
+Público objetivo: Jóvenes participantes
+Propósito: Promover participación respetuosa en espacios digitales.
+Responsable: Equipo de comunicaciones
+Mensaje: Participa con respeto y evita ataques personales.
+Tono: Pedagógico
+Llamado a la acción: Participa con respeto y evita ataques personales.
+Fuente o criterio de verificación: Equipo de comunicaciones.
+Observaciones editoriales: Promueve el respeto y la convivencia.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí.
 
 Pieza 3
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 1
+Día: Viernes
+Fecha: No especificada
+Tema: Participación ciudadana
+Tipo de pieza: Convocatoria a propuestas
+Canal: Mini-sitio comunitario
+Público objetivo: Comunidad general
+Propósito: Invitar a la comunidad a enviar propuestas claras.
+Responsable: Formulario comunitario
+Mensaje: Envía una propuesta clara y con propósito comunitario.
+Tono: Informativo
+Llamado a la acción: Envía una propuesta clara y con propósito comunitario.
+Fuente o criterio de verificación: Formulario comunitario.
+Observaciones editoriales: Incentiva la participación ciudadana.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí.
 
 Pieza 4
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 2
+Día: Lunes
+Fecha: No especificada
+Tema: Seguimiento comunitario
+Tipo de pieza: Resumen de propuestas recibidas
+Canal: Mini-sitio comunitario
+Público objetivo: Líderes comunitarios
+Propósito: Mostrar avances sin exponer datos sensibles.
+Responsable: API comunitaria
+Mensaje: Revisa las categorías más frecuentes.
+Tono: Informativo
+Llamado a la acción: Revisa las categorías más frecuentes.
+Fuente o criterio de verificación: API comunitaria.
+Observaciones editoriales: Respeta la privacidad y la minimización de datos.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí.
 
 Pieza 5
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 2
+Día: Miércoles
+Fecha: No especificada
+Tema: Lenguaje responsable
+Tipo de pieza: Recordatorio de lenguaje responsable
+Canal: Red comunitaria
+Público objetivo: Jóvenes participantes
+Propósito: Reforzar criterios de lenguaje responsable y no estigmatizante.
+Responsable: Reglas editoriales mínimas
+Mensaje: Evita mensajes ofensivos o estigmatizantes.
+Tono: Pedagógico
+Llamado a la acción: Evita mensajes ofensivos o estigmatizantes.
+Fuente o criterio de verificación: Reglas editoriales mínimas.
+Observaciones editoriales: Refuerza buenas prácticas de comunicación.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí.
 
 Pieza 6
 
-Semana:
-Día:
-Fecha:
-Tema:
-Tipo de pieza:
-Canal:
-Público objetivo:
-Propósito:
-Responsable:
-Mensaje:
-Tono:
-Llamado a la acción:
-Fuente o criterio de verificación:
-Observaciones editoriales:
+Semana: 2
+Día: Viernes
+Fecha: No especificada
+Tema: Cierre de difusión responsable
+Tipo de pieza: Cierre de campaña
+Canal: Moodle o mini-sitio
+Público objetivo: Comunidad general
+Propósito: Cerrar la campaña y recoger aprendizajes.
+Responsable: Equipo de seguimiento
+Mensaje: Consulta el balance y propone mejoras.
+Tono: Informativo
+Llamado a la acción: Consulta el balance y propone mejoras.
+Fuente o criterio de verificación: Equipo de seguimiento.
+Observaciones editoriales: Promueve la mejora continua y la participación.
 ¿Usa lenguaje responsable y no estigmatizante?
-Respuesta:
+Respuesta: Sí.
+

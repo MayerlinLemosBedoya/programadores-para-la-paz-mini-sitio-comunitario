@@ -31,6 +31,17 @@
       "llamadoAccion": "Publica avisos con información completa.",
       "fuente": "Protocolo editorial del curso",
       "revisionEditorial": "aprobada"
+    },
+    {
+      "id": 4,
+      "titulo": "Promueve la empatía digital",
+      "mensaje": "Fomentar la empatía en línea ayuda a construir una comunidad más solidaria y comprensiva.",
+      "categoria": "cultura-de-paz",
+      "audiencia": "todos los participantes",
+      "tono": "inspirador",
+      "llamadoAccion": "Practica la empatía en tus interacciones digitales.",
+      "fuente": "Equipo de comunicaciones",
+      "revisionEditorial": "aprobada"
     }
   ]
   

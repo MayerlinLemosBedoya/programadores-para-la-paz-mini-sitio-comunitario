@@ -1,8 +1,8 @@
 Reflexión sobre mini-sitio comunitario – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Mayerlin Lemos Bedoya
+Fecha: 10/06/2026
+Nombre de la rama: mayerlin_lemos
 
 Escribe una reflexión de 8 a 10 líneas respondiendo:
 
@@ -30,4 +30,5 @@ En tu respuesta menciona al menos cinco de estas ideas:
 - participación ciudadana
 - cultura de paz
 
-Respuesta:
+Respuesta: Un mini-sitio que consume una API puede ayudar a una comunidad a difundir información de forma responsable porque permite organizar y mostrar datos de manera clara y verificable. Mediante el uso de **fetch**, **async** y **await**, el sitio puede consultar información actualizada desde una **API** y procesarla en formato **JSON**. Además, la planificación de un **calendario editorial** facilita una comunicación constante y ordenada. La **revisión de fuentes** y la **moderación editorial básica** contribuyen a una difusión responsable y confiable. El uso de un lenguaje responsable y no estigmatizante fortalece la participación ciudadana y promueve una cultura de paz. Desde el punto de vista técnico, trabajar en un **proyecto único en GitHub**, utilizando una **rama personal** y sincronizando cambios con **git pull origin main**, permite colaborar de manera organizada. Cuando Git realiza un **fast-forward**, la integración de cambios es más sencilla y mantiene el proyecto actualizado.
+

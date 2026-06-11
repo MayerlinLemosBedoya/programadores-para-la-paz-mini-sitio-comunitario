@@ -100,6 +100,23 @@
       "fuente": "Equipo de seguimiento",
       "responsable": "Equipo docente",
       "observaciones": "Revisar consistencia con piezas anteriores."
-    }
+    },
+      {
+        "id": 7,
+        "semana": 3,
+        "dia": "Lunes",
+        "fecha": "Pendiente por definir",
+        "tema": "Empatía digital",
+        "tipoPieza": "Mensaje inspirador",
+        "pieza": "Mensaje de empatía digital",
+        "canal": "Red comunitaria",
+        "publicoObjetivo": "todos los participantes",
+        "proposito": "Fomentar la empatía en interacciones digitales.",
+        "tono": "inspirador",
+        "llamadoAccion": "Practica la empatía en tus interacciones digitales.",
+        "fuente": "Equipo de comunicaciones",
+        "responsable": "Equipo de comunicaciones",
+        "observaciones": "Incluir ejemplos de empatía digital."
+      } 
   ]
   

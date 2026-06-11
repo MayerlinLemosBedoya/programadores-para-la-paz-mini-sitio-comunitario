@@ -1,47 +1,57 @@
 Conceptos básicos de async y await – Clase 21
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Mayerlin Lemos Bedoya
+Fecha: 10/06/2026
+Nombre de la rama: mayerlin_lemos
 
 Responde con tus propias palabras.
-
 1. ¿Qué es una promesa en JavaScript?
 
 Respuesta:
+Una promesa es un objeto que representa el resultado futuro de una operación asíncrona. Puede cumplirse correctamente o producir un error.
 
 2. ¿Qué significa async?
 
 Respuesta:
+Significa que la función es asíncrona y que dentro de ella se puede utilizar await para esperar el resultado de promesas.
 
 3. ¿Qué significa await?
 
 Respuesta:
+Permite pausar la ejecución de una función asíncrona hasta que una promesa se resuelva o se rechace.
 
 4. ¿Por qué fetch devuelve una promesa?
 
 Respuesta:
+Porque la respuesta de una API no llega inmediatamente. Fetch realiza una petición al servidor y devuelve una promesa mientras espera la respuesta.
 
 5. ¿Qué diferencia viste entre .then() y async/await?
 
 Respuesta:
+Ambos sirven para trabajar con promesas. Sin embargo, async/await hace que el código sea más fácil de leer porque parece código secuencial, mientras que .then() utiliza encadenamiento de funciones.
 
 6. ¿Qué hace try en esta práctica?
 
 Respuesta:
+Try permite ejecutar código que puede generar errores, como las peticiones a la API usando fetch y await.
 
 7. ¿Qué hace catch en esta práctica?
 
 Respuesta:
+Catch captura los errores que ocurren dentro del bloque try y muestra un mensaje cuando la operación falla.
 
 8. ¿Qué ruta se usa para cargar mensajes?
 
 Respuesta:
+/api/mensajes
 
 9. ¿Qué ruta se usa para cargar calendario editorial?
 
 Respuesta:
+/api/calendario
 
 10. ¿Cómo ayuda async y await a leer mejor el código?
 
 Respuesta:
+Async y await permiten escribir código asíncrono de forma más clara y ordenada, ya que se puede leer paso a paso sin usar múltiples llamadas a .then().
+
